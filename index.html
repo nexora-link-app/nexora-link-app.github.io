@@ -65,6 +65,48 @@ footer{padding-bottom:120px!important}
 .tabbar svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tabbar button[aria-current=page]{background:#657fe840;color:var(--text);box-shadow:inset 0 1px 0 #ffffff30}}
 </style>
+<style>
+nav .links a[aria-current=true]{background:linear-gradient(120deg,var(--a),var(--b));border-color:transparent;color:#fff;box-shadow:0 6px 18px #657fe866}
+.cmpw{padding:10px;overflow:hidden}
+.cmp{border-collapse:separate;border-spacing:0}
+.cmp th,.cmp td{padding:16px 18px;border-bottom:1px solid var(--line);vertical-align:middle}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{font-size:17px;font-weight:700}
+.cmp td:first-child{font-weight:600;color:var(--text);width:28%}
+.cmp th:nth-child(2),.cmp td:nth-child(2){background:#657fe822;border-inline:1px solid #657fe866;width:38%}
+.cmp th:nth-child(2){background:linear-gradient(120deg,var(--a),var(--b));color:#fff;border-radius:14px 14px 0 0;text-align:center;letter-spacing:.12em}
+.cmp th:nth-child(3){text-align:center;color:var(--mut)}
+.cmp tr:last-child td:nth-child(2){border-bottom:1px solid #657fe866;border-radius:0 0 14px 14px}
+.cmp tbody tr:not(:first-child):hover td{background-color:#657fe818}
+.cmp tbody tr:not(:first-child):hover td:nth-child(2){background-color:#657fe838}
+.cmp td[class]{position:relative;padding-inline-start:48px}
+.cmp td[class]::after{content:"";position:absolute;inset-inline-start:16px;top:50%;width:21px;height:21px;margin-top:-10.5px;background:center/contain no-repeat}
+.cmp td.y::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%231fae8f'/%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.cmp td.n::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23e0637a'/%3E%3Cpath d='M7 7l6 6M13 7l-6 6' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.cmp td.m::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23d9983f'/%3E%3Cpath d='M6 10h8' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.cmp td.q::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%238089ad'/%3E%3Cpath d='M7.6 7.8a2.5 2.5 0 113.4 2.4c-.7.3-1 .8-1 1.5M10 14.6v.1' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+@media(max-width:600px){
+.cmpw{padding:0;background:transparent;border:0;box-shadow:none}
+.cmp,.cmp tbody{display:block;font-size:13.5px}
+.cmp tr{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;margin-bottom:12px}
+.cmp tr:first-child{display:none}
+.cmp td:first-child{grid-column:1/-1;width:auto;border:0;padding:2px 4px 4px;font-size:15px;background:none!important}
+.cmp td[class],.cmp td:nth-child(2),.cmp tr:last-child td:nth-child(2){width:auto;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.cmp td:nth-child(2),.cmp tr:last-child td:nth-child(2){border-color:#657fe888}
+.cmp td[class]::before{display:block;font-weight:700;font-size:11px;letter-spacing:.08em;margin-bottom:6px;padding-inline-start:28px;line-height:21px;color:var(--mut)}
+.cmp td:nth-child(2)::before{content:"NEXORA";color:var(--text)}
+.cmp td:nth-child(3)::before{content:"Phone Link"}
+.cmp td[class]::after{inset-inline-start:12px;top:10px;margin-top:0}
+}
+@media(max-width:760px){
+.tabbar{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.tabbar button,.tabbar button[aria-current=page]{position:relative;z-index:1;background:transparent;box-shadow:none}
+.tabbar button:active{transform:none}
+.tabbar button.hot{color:var(--text)}
+.tabbar .lens{position:absolute;left:0;top:6px;bottom:6px;width:0;border-radius:28px;background:#657fe845;box-shadow:inset 0 1px 0 #ffffff40,inset 0 0 0 1px #ffffff1f;pointer-events:none;transition:translate .35s cubic-bezier(.3,1.3,.5,1),scale .25s,background .25s}
+.tabbar.drag .lens{transition:scale .25s,background .25s;scale:1.1 1.16;background:#657fe866}
+}
+</style>
 </head>
 <body>
 <style>#prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--a),var(--b),var(--ok));z-index:20}
@@ -162,14 +204,14 @@ video{display:block;width:100%;height:auto;aspect-ratio:16/9}</style>
 <div class="card fn" style="--c:#a27ff0"><u></u><h3>Yüksək səviyyəli dizayn</h3><p>Yumşaq şüşə görünüşü, canlı animasiyalar, açıq və qaranlıq mövzu. Animasiyaları azaltmaq da olur.</p></div>
 <div class="card fn" style="--c:#657fe8"><u></u><h3>Altı funksiya, bir yer</h3><p>Fayl, bufer, batareya, bildiriş, qalereya və idarəetmə üçün ayrı tətbiqlər axtarmırsan.</p></div></div>
 <h3 style="margin:28px 0 12px">Phone Link ilə müqayisə</h3>
-<div class="card tw"><table><tr><th></th><th>NEXORA</th><th>Phone Link</th></tr>
-<tr><td>Hesab</td><td>Lazım deyil</td><td>Microsoft hesabı lazımdır</td></tr>
-<tr><td>Faylı sürüşdürüb göndərmək</td><td>Android 10 və yuxarı üçün</td><td>Yalnız seçilmiş telefonlarda</td></tr>
-<tr><td>Kompüteri uzaqdan idarə</td><td>Proqram açmaq, kilid, yuxu, səs, musiqi, ekran görüntüsü</td><td>Kilid və enerji əmrləri</td></tr>
-<tr><td>Azərbaycan dili</td><td>Var, cəmi 10 dil</td><td>Yoxlanmayıb</td></tr>
-<tr><td>Zəng və SMS</td><td>Yoxdur</td><td>Var</td></tr>
-<tr><td>iPhone dəstəyi</td><td>Yoxdur</td><td>Var</td></tr>
-<tr><td>Quraşdırma</td><td>Android üçün kompüter və kabel lazımdır</td><td>Rəsmi mağazalardan</td></tr></table></div>
+<div class="card tw cmpw"><table class="cmp"><tr><th></th><th>NEXORA</th><th>Phone Link</th></tr>
+<tr><td>Hesab</td><td class="y">Lazım deyil</td><td class="m">Microsoft hesabı lazımdır</td></tr>
+<tr><td>Faylı sürüşdürüb göndərmək</td><td class="y">Android 10 və yuxarı üçün</td><td class="m">Yalnız seçilmiş telefonlarda</td></tr>
+<tr><td>Kompüteri uzaqdan idarə</td><td class="y">Proqram açmaq, kilid, yuxu, səs, musiqi, ekran görüntüsü</td><td class="m">Kilid və enerji əmrləri</td></tr>
+<tr><td>Azərbaycan dili</td><td class="y">Var, cəmi 10 dil</td><td class="q">Yoxlanmayıb</td></tr>
+<tr><td>Zəng və SMS</td><td class="n">Yoxdur</td><td class="y">Var</td></tr>
+<tr><td>iPhone dəstəyi</td><td class="n">Yoxdur</td><td class="y">Var</td></tr>
+<tr><td>Quraşdırma</td><td class="m">Android üçün kompüter və kabel lazımdır</td><td class="y">Rəsmi mağazalardan</td></tr></table></div>
 <p style="margin-top:18px;color:var(--mut)">Hesabsız, yerli əlaqə və geniş idarəetmə istəyirsənsə NEXORA uyğundur. Zəng, SMS və ya iPhone lazımdırsa, Phone Link daha yaxşı seçimdir.</p>
 <p style="margin-top:10px;font-size:13px;color:var(--mut)">Phone Link haqqında mənbə: <a href="https://support.microsoft.com/en-US/phone-link">Microsoft dəstək</a>, <a href="https://support.microsoft.com/en-us/help/4539429">fayl köçürmə</a>, <a href="https://androidauthority.com/link-to-windows-android-restart-sleep-shut-down-3723202">Android Authority</a>. Dekabr 2026.</p></section>
 
@@ -245,6 +287,31 @@ function goHash(h){const e=h.length>1&&document.getElementById(h.slice(1)),g=e&&
 document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(a&&goHash(a.getAttribute('href')))ev.preventDefault()});
 setTab('home');goHash(location.hash);
 const navH=()=>document.documentElement.style.setProperty('--navh',document.querySelector('nav').offsetHeight+'px');addEventListener('resize',navH);navH();
+
+const bar=document.querySelector('.tabbar'),lens=document.createElement('i');lens.className='lens';bar.prepend(lens);
+const cur2=()=>bar.querySelector('[aria-current]');
+function placeLens(){const b=cur2();if(!b||!b.offsetWidth)return;lens.style.width=b.offsetWidth+'px';lens.style.translate=b.offsetLeft+'px 0'}
+new MutationObserver(placeLens).observe(bar,{subtree:true,attributes:true,attributeFilter:['aria-current']});
+addEventListener('resize',placeLens);placeLens();
+let drag=null;
+const nearest=x=>tbs.reduce((a,b)=>{const d=e=>{const r=e.getBoundingClientRect();return Math.abs(x-r.left-r.width/2)};return d(b)<d(a)?b:a});
+const hot=b=>tbs.forEach(e=>e.classList.toggle('hot',e===b));
+function follow(x){const r=bar.getBoundingClientRect(),w=lens.offsetWidth,p=Math.max(6,Math.min(r.width-w-8,x-r.left-w/2-1));lens.style.translate=p+'px 0';hot(nearest(x))}
+bar.addEventListener('pointerdown',e=>{if(e.button)return;drag={x:e.clientX,id:e.pointerId,on:false};try{bar.setPointerCapture(e.pointerId)}catch(_){}
+ drag.t=setTimeout(()=>{if(drag){drag.on=true;bar.classList.add('drag');follow(drag.x)}},180)});
+bar.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;if(!drag.on&&Math.abs(e.clientX-drag.x)>6){drag.on=true;bar.classList.add('drag')}drag.x=e.clientX;if(drag.on)follow(e.clientX)});
+function end(e,ok){if(!drag||e.pointerId!==drag.id)return;clearTimeout(drag.t);drag=null;bar.classList.remove('drag');hot(null);
+ const b=ok&&nearest(e.clientX);if(b)setTab(b.dataset.t,b!==cur2()||scrollY>0);placeLens()}
+bar.addEventListener('pointerup',e=>end(e,true));bar.addEventListener('pointercancel',e=>end(e,false));
+bar.addEventListener('contextmenu',e=>e.preventDefault());
+tbs.forEach(b=>b.onclick=e=>{if(!e.detail)setTab(b.dataset.t,true)});
+const box=document.querySelector('nav .links'),links=[...box.querySelectorAll('a')];let spyOn=null,tick=false;
+function spy(){tick=false;const line=document.querySelector('nav').offsetHeight+innerHeight*.3;let now=null;
+ links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s.getBoundingClientRect().top<line)now=a});
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)now=links[links.length-1];
+ if(now===spyOn)return;spyOn=now;links.forEach(a=>a===now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+ if(now&&box.scrollWidth>box.clientWidth){const r=now.getBoundingClientRect(),q=box.getBoundingClientRect();box.scrollBy({left:r.left+r.width/2-q.left-q.width/2,behavior:'smooth'})}}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(spy)}},{passive:true});addEventListener('resize',spy);spy();
 
 const vid=document.getElementById('vid'),track=vid.addTextTrack('captions','NEXORA');track.mode='showing';
 function captions(){track.mode='hidden';[...(track.cues||[])].forEach(c=>track.removeCue(c));const q=CUES.cues;
